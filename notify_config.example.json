@@ -1,0 +1,7 @@
+{
+    "webhook_url": "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=YOUR_WEBHOOK_KEY",
+    "server_chan_keys": [
+        "SCT_YOUR_SENDKEY_1",
+        "SCT_YOUR_SENDKEY_2"
+    ]
+}

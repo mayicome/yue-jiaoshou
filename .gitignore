@@ -1,0 +1,48 @@
+# Secrets
+notify_config.json
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+
+# Large market data / Excel / dumps
+*.xlsx
+*.xls
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.pkl
+*.h5
+*.feather
+
+# Known huge / data directories
+logs/
+全A股/
+全A股开发调试/
+共享文件夹/
+原始数据/
+__pycache__/
+
+# Python / caches
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.venv/
+
+# Binaries / archives
+*.exe
+*.dll
+*.zip
+*.7z
+*.rar
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
